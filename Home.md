@@ -1,0 +1,15 @@
+# Welcome to the FluentlySharePoint wiki!
+
+## History, motivation, future
+The original idea to create this library comes from years of experience working with CSOM. CSOM at times can be very descriptive and tedious to work with but can be quite "easily" reworked into serious of extension methods. 
+
+Although it seems everything is now machine learning and Javascript, we at KEEN|MATE still think there is a lot of applications this library will be useful to.
+
+The plan is to have a library that can easily save and load POCO objects to SharePoint without a need to do anything else (through the magic of .NET reflection), to be able to use CAML builder to build complex queries and retrieve already populated data models. To be able to create multiple lists, folders, items at once. Simply to make it more fun to use CSOM and SharePoint then before.
+
+## Contents
+
+- How to connect?
+- Retrieve items
+- List operations
+- Items operations
