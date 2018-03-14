@@ -9,7 +9,8 @@ The plan is to have a library that can easily save and load POCO objects to Shar
 
 ## Contents
 
-- How to connect?
-- Retrieve items
-- List operations
-- Items operations
+- [Basic usage](Basic-usage)
+  - [How to connect?](Basic-usage#how-to-connect)
+  - Retrieve items
+  - List operations
+  - Items operations
