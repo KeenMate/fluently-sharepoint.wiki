@@ -19,3 +19,8 @@ op.CreateList("My super cool list", ListTemplate.DocumentLibrary)
 var data = op.LoadList("List #1")
              .GetItems(); // Returns ListItemCollection
 ```
+
+# Retrieve items using a query
+```c#
+var data = op.LoadList("Third list")
+             .GetItems("<Query><Where><Eq><FieldRef Name='Group'/><Value Type='Text'>Managers</Value></Eq></Where></Query>");
