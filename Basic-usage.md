@@ -1,0 +1,17 @@
+# How to connect
+```c#
+public const string UserName = "superuser@keenmate.com";
+public const string Password = "SuperSecretPassword";
+
+var op = "https://keenmate.sharepoint.com/sites/demo/fluently-sharepoint/"
+         .Create()
+         .SetOnlineCredentials(UserName, Password)
+         .Execute(); // Call execute first to load initial data
+  
+// ... do whatever you want
+  
+op.CreateList("My super cool list", ListTemplate.DocumentLibrary)
+  .Execute();
+```
+
+# 
