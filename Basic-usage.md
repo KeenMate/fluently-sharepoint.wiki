@@ -22,5 +22,5 @@ var data = op.LoadList("List #1")
 
 # Retrieve items using CAML query
 ```c#
-var data = op.LoadList("Third list")
+var data = op.LoadList("List #1")
              .GetItems("<Query><Where><Eq><FieldRef Name='Group'/><Value Type='Text'>Managers</Value></Eq></Where></Query>");
