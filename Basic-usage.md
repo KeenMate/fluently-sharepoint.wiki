@@ -14,4 +14,8 @@ op.CreateList("My super cool list", ListTemplate.DocumentLibrary)
   .Execute();
 ```
 
-# 
+# Retrieve all items
+```c#
+var data = op.LoadList("List #1")
+             .GetItems(); // Returns ListItemCollection
+```
