@@ -33,6 +33,19 @@ op.DeleteItems("<Query><Where><Eq><FieldRef Name='Group'/><Value Type='Text'>Emp
   .Execute();
 ```
 
+# Add column
+```c#
+op.AddColumn("Notes", FieldType.Text)
+  .Execute();
+```
+
+# Modify column
+```c#
+// Change column type to Choice
+op.ModifyColumn("Group", FieldType.Choice)
+  .Execute();
+```
+
 # Delete column
 ```c#
 op.DeleteColumn("Note")
