@@ -13,8 +13,8 @@ op.SelectList("List #1") // Now you can manipulate the list
 ```
 
 # Retrieve items
+*You have to choose list to operate on using LoadList or SelectList first*
 ```c#
-// You have to choose list to operate on using LoadList or SelectList first
 // All items
 var data = op.GetItems(); // Returns ListItemCollection
 
