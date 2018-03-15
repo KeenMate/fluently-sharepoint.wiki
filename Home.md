@@ -22,7 +22,9 @@ The plan is to have a library that can easily save and load POCO objects to Shar
 - [Items operations](Items-operations)
   - [Retrieve items](Items-operations#retrieve-items)
   - [Delete items](Items-operations#delete-items)
-- Folder operations
+- [Folder operations](Folder-operations)
+  - [Create folder](Folder-operations#create-folder)
+  - [Delete folder](Folder-operations#delete-folder)
 - Web operations
 - Site operations
 - [Technical details](Technical-details)
