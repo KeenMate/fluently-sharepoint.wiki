@@ -1,9 +1,9 @@
-# Loading list information
+# Load list information
 ```c#
 op.LoadList("List #1") // This also selects the list for further operations
 ```
 
-# Selecting list to operate on
+# Select list to operate on
 ```c#
 op.SelectList("List #1") // Now you can manipulate the list
 ```
@@ -19,7 +19,7 @@ var data = op.GetItems(); // Returns ListItemCollection
 var data = op.GetItems("<Query><Where><Eq><FieldRef Name='Group'/><Value Type='Text'>Managers</Value></Eq></Where></Query>");
 ```
 
-# Deleting column
+# Delete column
 ```c#
 op.DeleteColumn("Note")
   .Execute();
