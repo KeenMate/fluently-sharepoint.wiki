@@ -24,3 +24,4 @@ var data = op.LoadList("List #1")
 ```c#
 var data = op.LoadList("List #1")
              .GetItems("<Query><Where><Eq><FieldRef Name='Group'/><Value Type='Text'>Managers</Value></Eq></Where></Query>");
+```
