@@ -10,7 +10,7 @@ var op = "https://keenmate.sharepoint.com/sites/demo/fluently-sharepoint/"
   
 // ... do whatever you want ...
   
-op.CreateList("My super cool list", ListTemplate.DocumentLibrary)
+op.CreateList("My super cool documents", ListTemplate.DocumentLibrary)
   .Execute();
 ```
 
