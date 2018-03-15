@@ -29,6 +29,7 @@ op.DeleteItems()
 ```c#
 op.DeleteItems("<Query><Where><Eq><FieldRef Name='Group'/><Value Type='Text'>Employees</Value></Eq></Where></Query>")
   .Execute();
+```
 
 # Delete column
 ```c#
