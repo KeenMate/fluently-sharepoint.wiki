@@ -1,6 +1,10 @@
 # Load list information
 ```c#
+// Load basic information
 op.LoadList("List #1") // This also selects the list for further operations
+
+// Use custom loader
+op.LoadList("List #1", (context, list) => context.Load(list, l => l.EventReceivers));
 ```
 
 # Select list to operate on
@@ -8,25 +12,23 @@ op.LoadList("List #1") // This also selects the list for further operations
 op.SelectList("List #1") // Now you can manipulate the list
 ```
 
-# Retrieve all items
+# Retrieve items
 ```c#
 // You have to choose list to operate on using LoadList or SelectList first
+// All items
 var data = op.GetItems(); // Returns ListItemCollection
-```
 
-# Retrieve items using CAML query
-```c#
+// Filter using CAML query
 var data = op.GetItems("<Query><Where><Eq><FieldRef Name='Group'/><Value Type='Text'>Managers</Value></Eq></Where></Query>");
 ```
 
-# Delete all items
+# Delete items
 ```c#
+// All items
 op.DeleteItems()
   .Execute();
-```
 
-# Delete items using CAML query
-```c#
+// Filter using CAML query
 op.DeleteItems("<Query><Where><Eq><FieldRef Name='Group'/><Value Type='Text'>Employees</Value></Eq></Where></Query>")
   .Execute();
 ```
