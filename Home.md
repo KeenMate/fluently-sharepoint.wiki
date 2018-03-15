@@ -25,7 +25,14 @@ The plan is to have a library that can easily save and load POCO objects to Shar
 - [Folder operations](Folder-operations)
   - [Create folder](Folder-operations#create-folder)
   - [Delete folder](Folder-operations#delete-folder)
-- Web operations
+- [Web operations](Web-operations)
+  - [Load webs](Web-operations#load-webs)
+  - [Load web](Web-operations#load-web)
+  - [Select web](Web-operations#select-web)
+  - [Add web](Web-operations#add-web)
+  - [Delete web](Web-operations#delete-web)
+  - [Create list](Web-operations#create-list)
+  - [Delete list](Web-operations#delete-list)
 - Site operations
 - [Technical details](Technical-details)
   - [Basic data loading](Technical-details#basic-data-loading)
