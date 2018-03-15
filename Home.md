@@ -13,8 +13,8 @@ The plan is to have a library that can easily save and load POCO objects to Shar
   - [How to connect](Basic-usage#how-to-connect)
   - [Retrieve all items](Basic-usage#retrieve-all-items)
   - [Retrieve items using CAML query](Basic-usage#retrieve-items-using-caml-query)
-- List operations
-- Items operations
+- [List operations](List-operations)
+- [Items operations](Items-operations)
 - Folder operations
 - [Technical details](Technical-details)
   - [Basic data loading](Technical-details#basic-data-loading)
