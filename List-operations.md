@@ -2,9 +2,11 @@
 ```c#
 // Load basic information
 op.LoadList("List #1") // This also selects the list for further operations
+  .Execute();
 
 // Use custom loader
-op.LoadList("List #1", (context, list) => context.Load(list, l => l.EventReceivers));
+op.LoadList("List #1", (context, list) => context.Load(list, l => l.EventReceivers))
+  .Execute();
 ```
 
 # Select list to operate on
